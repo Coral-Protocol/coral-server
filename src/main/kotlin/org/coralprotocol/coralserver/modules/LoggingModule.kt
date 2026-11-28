@@ -92,7 +92,7 @@ val loggingModule = module {
 
         val fileFilter = ThresholdFilter()
         fileFilter.setLevel(loggingConfig.fileLogLevel.toString())
-        consoleFilter.start()
+        fileFilter.start()
 
         val logFileAppender = RollingFileAppender<ILoggingEvent>()
         logFileAppender.setContext(logCtx)
